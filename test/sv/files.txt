@@ -1,1 +1,2 @@
-
+test/sv/lib/tb_util.sv
+-y test/sv/lib
